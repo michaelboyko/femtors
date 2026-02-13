@@ -1,0 +1,131 @@
+// Layouts - Footer
+//--------------------------------------------//
+
+// General
+.site-footer
+{
+
+	.ast-builder-grid-row-container-inner
+	{
+		max-width: 1520px;
+		margin: 0 auto;
+		width: 100%;
+	}
+
+	.site-footer-section
+	{
+
+		margin-bottom: 0 !important;
+
+	}
+
+	// Primary Footer
+	.site-primary-footer-wrap[data-section="section-primary-footer-builder"]
+	{
+
+		background-color: transparent;
+		padding: 100px 0;
+		border: 0;
+
+		.ast-builder-grid-row
+		{
+			max-width: none;
+			padding-left: 20px;
+			padding-right: 20px;
+		}
+
+	}
+
+	// Below Footer
+	.site-below-footer-wrap
+	{
+
+		padding: 10px 0;
+		min-height: 0;
+
+		.ast-builder-grid-row-container-inner
+		{
+
+			width: 100%;
+
+			.ast-builder-grid-row
+			{
+				max-width: 1520px;
+				padding: 0 20px;
+			}
+
+		}
+
+		.site-below-footer-inner-wrap
+		{
+
+			display: grid;
+			grid-template-columns: repeat(2, max-content);
+			grid-gap: 20px;
+			justify-content: space-between;
+
+			@include r(lg)
+			{
+				grid-template-columns: 1fr;
+				grid-gap: 5px;
+			}
+
+		}
+
+	}
+
+	.ast-footer-html-1
+	{
+
+		p
+		{
+			font-size: 16px;
+			line-height: 26px;
+			text-transform: uppercase;
+		}
+
+		img
+		{
+
+			display: inline-block;
+			margin: 0 10px 2px 0;
+
+			@include r(xsm)
+			{
+				margin: 0;
+			}
+
+		}
+
+		.footer-author
+		{
+
+			@include r(xsm)
+			{
+				display: block;
+			}
+			
+		}
+	
+	}
+
+	// Copyright
+	.ast-footer-copyright
+	{
+
+		margin: 0 !important;
+
+		p
+		{
+			font-size: 16px;
+			line-height: 26px;
+		}
+
+		.nowrap
+		{
+			white-space: nowrap;
+		}
+
+	}
+
+}

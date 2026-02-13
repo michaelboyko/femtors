@@ -1,0 +1,479 @@
+// Layouts - Header
+//--------------------------------------------//
+
+// General
+
+.ast-container
+{
+    max-width: var(--wp--custom--ast-content-width-size);
+}
+
+#wpadminbar
+{
+    z-index: 999999;
+}
+
+// Sticky Header Menu
+
+#ast-fixed-header .main-header-bar
+{
+    background-color: var(--ast-global-color-1);
+    @include box-shadow(0px 0px 10px rgba(0,0,0,0));
+    padding: 15px 0;
+}
+
+[CLASS*="-sticky-header-active"] .ast-header-sticked [data-section="section-header-mobile-trigger"] .ast-button-wrap
+{
+
+    .mobile-menu-toggle-icon
+    {
+        background-color: var(--ast-global-color-2);
+    }
+
+}
+
+// Primary Header Bar
+
+.ast-primary-header-bar
+{
+    padding: 15px 0;
+}
+
+#masthead .ast-mobile-header-wrap .ast-primary-header-bar
+{
+    
+    .ast-builder-grid-row
+    {
+        grid-template-columns: auto 40px;
+        grid-column-gap: 40px;
+    }
+
+}
+
+.site-primary-header-wrap.ast-container
+{
+    max-width: 1520px;
+}
+
+.header-lang-selector
+{
+
+    position: relative;
+    width: 130px;
+
+    @include r(sm)
+    {
+        width: 80px;
+    }
+
+    .gt_float_switcher
+    {
+
+        width: 130px;
+
+        @include r(sm)
+        {
+            width: 80px;
+        }
+
+    }
+
+    .gt_float_switcher-arrow
+    {
+
+        margin-left: 16px;
+        transform: rotate(0deg) !important;
+        background-image: url("data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' width='16' height='16' viewBox='0 0 285 285'><path d='M282 76.5l-14.2-14.3a9 9 0 0 0-13.1 0L142.5 174.4 30.3 62.2a9 9 0 0 0-13.2 0L3 76.5a9 9 0 0 0 0 13.1l133 133a9 9 0 0 0 13.1 0l133-133a9 9 0 0 0 0-13z' style='fill:%23FFF'/></svg>") !important;
+
+        @include r(sm)
+        {
+            margin-left: 0;
+        }
+
+        &.gt_arrow_rotate
+        {
+            transform: rotate(-180deg) !important;
+        }
+
+    }
+
+    .gtranslate_wrapper
+    {
+        position: absolute;
+        top: -22px;
+        left: 0;
+    }
+
+    .gt_float_switcher
+    {
+
+        background-color: var(--ast-global-color-2);
+        font-size: 14px !important;
+
+        @include r(sm)
+        {
+            font-size: 12px !important;
+        }
+
+        .gt-selected
+        {
+
+            background-color: var(--ast-global-color-2);
+
+            .gt-current-lang
+            {
+
+                color: #FFF;
+
+                @include r(sm)
+                {
+                    padding-left: 10px !important;
+                    padding-right: 10px !important;
+                }
+
+            }
+
+            .gt-lang-code
+            {
+                @include r(sm)
+                {
+                    display: none !important;
+                }
+            }
+
+        }
+
+        .gt_options a
+        {
+
+            color: #FFF;
+            display: block !important;
+
+            &:hover
+            {
+                background-color: var(--ast-global-color-1);
+            }
+
+            img
+            {
+                @include r(sm)
+                {
+                    display: block;
+                }
+            }
+
+        }
+
+    }
+
+}
+
+// Header Logo
+
+.ast-logo-title-inline
+{
+
+    .ast-site-identity
+    {
+        padding: 0;
+    }
+
+    .site-logo-img
+    {
+
+        padding: 0;
+
+        a
+        {
+            transition: color 0.5s ease;
+        }
+
+        img
+        {
+
+            @include r(xxl)
+            {
+                max-width: 166px !important;
+            }
+
+            @include r(xl)
+            {
+                max-width: 120px !important;
+            }
+
+            @include r(xsm)
+            {
+                max-width: 100px !important;
+            }
+
+        }
+
+    }
+
+}
+
+// Header Navigation
+
+.ast-mobile-popup-drawer.active .ast-mobile-popup-inner
+{
+
+    .ast-builder-html-element > p
+    {
+        display: none !important;
+    }
+
+}
+
+.ast-builder-menu, #ast-fixed-header
+{
+
+    .main-navigation
+    {
+
+        .menu-item
+        {
+
+            padding-bottom: 0;
+
+            .menu-link
+            {
+
+                padding: 0 20px;
+                font-weight: 400;
+                text-transform: uppercase;
+
+                @media (min-width:1001px) and (max-width:1170px)
+                {
+                    padding: 0 12px;
+                    font-size: 14px;
+                }
+
+                &.mPS2id-highlight
+                {
+                    color: var(--ast-global-color-0);
+                }
+
+            }
+
+            .dropdown-menu-toggle
+            {
+                display: none;
+            }
+
+        }
+
+    }
+
+}
+
+// Header Mobile Menu
+
+.ast-popup-nav-open, .ast-main-header-nav-open
+{
+    overflow: hidden !important;
+
+    ::-webkit-scrollbar
+    {
+        width: 0px;
+    }
+
+}
+
+.ast-mobile-popup-inner
+{
+
+    display: grid !important;
+    grid-template-rows: max-content auto;
+    background-color: var(--ast-global-color-1) !important;
+
+    .ast-mobile-popup-content
+    {
+        align-self: center;
+    }
+
+}
+
+.ast-mobile-popup-content
+{
+
+    max-height: calc(100vh - 150px);
+    overflow-y: auto;
+
+}
+
+.ast-mobile-popup-drawer .ast-mobile-popup-overlay
+{
+    background-color: rgba(0, 0, 0, 0.5);;
+}
+
+// Mobile Toggle Button
+
+[data-section="section-header-mobile-trigger"] .ast-button-wrap, 
+[CLASS*="-sticky-header-active"] .ast-header-sticked [data-section="section-header-mobile-trigger"] .ast-button-wrap
+{
+
+    button
+    {
+        padding: 0 !important;
+        outline: none !important;
+    }
+
+    .mobile-menu-toggle-icon
+    {
+
+        background-color: transparent;
+        @include border-radius(50%);
+        padding: 10px;
+
+        &:hover
+        {
+
+            .ast-mobile-svg
+            {
+                fill: #FFF;
+            } 
+
+        }
+
+        .ast-mobile-svg
+        {
+
+            transition: fill 0.5s ease;
+            fill: #FFF;
+            width: 30px;
+            height: 30px;
+
+        }
+
+    }
+
+}
+
+// Mobile Menu Close
+
+.ast-mobile-popup-drawer .menu-toggle-close
+{
+
+    @include r(lg)
+    {
+        margin-left: auto;
+    }
+
+    svg
+    {
+        fill: #FFF;
+        width: 40px;
+        height: 40px;
+    }
+
+}
+
+#menu-toggle-close
+{
+    margin-top: 20px;
+    margin-right: 10px;
+}
+
+.ast-builder-menu-mobile .main-navigation .menu-item .ast-menu-toggle svg
+{
+    margin-bottom: 8px !important;
+}
+
+// Header Mobile Navigation
+
+.ast-builder-menu-mobile
+{
+
+    max-width: 768px;
+    margin: 0 auto;
+    padding-top: 20px !important;
+    padding-left: 20px;
+    padding-right: 20px;
+
+    .main-navigation
+    {
+
+        ul
+        {
+            background-color: transparent !important;
+        }
+    
+        .menu-item
+        {
+
+            margin-bottom: 20px;
+            padding-bottom: 20px;
+            border-bottom: 1px #999 solid;
+            background-color: transparent !important;
+
+            &:last-child
+            {
+                border: 0;
+                padding-bottom: 0;
+                margin-bottom: 0;
+            }
+
+            .menu-link
+            {
+
+                padding: 0 !important;
+                color: #FFF !important;
+                font-size: 24px !important;
+                line-height: 34px !important;
+                background-color: transparent !important;
+
+                @include r(sm)
+                {
+                    font-size: 20px !important;
+                    line-height: 30px !important;
+                }
+
+
+            }
+
+            &:hover, &.current-menu-item, &.current-menu-parent, &.current-page-ancestor, &.current_page_parent
+            {
+
+                .menu-link
+                {
+                    color: var(--ast-global-color-0) !important;
+                }
+
+                .ast-menu-toggle svg
+                {
+                    color: var(--ast-global-color-0) !important;
+                }
+
+            }
+
+            &.ast-submenu-expanded > .ast-menu-toggle
+            {
+
+                transform: none !important;
+
+                svg
+                {
+                    transform: rotate(180deg);
+                }
+
+            }
+
+            .ast-menu-toggle
+            {
+
+                outline: none !important;
+
+                svg
+                {
+                    transition: all 0.5s ease;
+                    color: var(--ast-global-color-0) !important;
+                    margin-top: 7px;
+                }
+
+            }
+
+        }
+
+    }
+
+}

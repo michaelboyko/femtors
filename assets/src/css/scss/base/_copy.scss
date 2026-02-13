@@ -1,0 +1,119 @@
+// Typography - Copy
+//--------------------------------------------//
+
+h1, h2, h3, h4, h5, h6, 
+.elementor-widget-heading .elementor-heading-title
+{
+	margin-bottom: 0;
+}
+
+.entry-content
+{
+
+	h1, h2, h3, h4, h5, h6, p, ul, ol
+	{
+		margin-bottom: 40px;
+	}
+	
+}
+
+.subtitle
+{
+
+	&.elementor-widget:not(:last-child)
+	{
+		margin-bottom: 0px;
+	}
+
+}
+
+p,
+.elementor-text-editor,
+.elementor-widget-text-editor
+{
+
+	letter-spacing: 0;
+	padding-bottom: 0;
+	margin-bottom: 40px;
+
+	&:last-child {
+		margin-bottom: 0;
+	}
+
+	h1, h2, h3, h4, h5, h6
+	{
+
+		&:last-child {
+			margin-bottom: 0;
+		}
+
+	}
+
+}
+
+ul
+{
+	list-style: disc;
+}
+
+ol
+{
+	list-style: decimal;
+}
+
+ul,
+ol
+{
+
+	margin: 0 0 40px 20px;
+
+	&:last-child
+	{
+		margin-bottom: 0;
+	}
+
+	li {
+		letter-spacing: 0;
+	}
+
+}
+
+li > ul,
+li > ol
+{
+	margin-bottom: 0;
+	margin-left: 20px;
+}
+
+a
+{
+	outline: none !important;
+	letter-spacing: 0;
+}
+
+blockquote
+{
+
+	padding: 20px;
+	margin-bottom: 40px;
+
+	p
+	{
+		font-style: italic;
+		margin: 0;
+	}
+
+}
+
+address
+{
+	margin-bottom: 0;
+}
+
+hr
+{
+	background-color: #EEE;
+	border: 0;
+	height: 1px;
+	margin-bottom: 40px;
+}
